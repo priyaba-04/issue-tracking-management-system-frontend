@@ -55,8 +55,7 @@ issue-tracker-frontend/
 1. Clone this repository.
 
 ```bash
-git clone [https://github.com/priyaba-04/issue-tracking-management-system-frontend.git](https://github.com/priyaba-04/issue-tracking-management-system-frontend.git)
-```
+git clone https://github.com/priyaba-04/issue-tracking-management-system-frontend.git
 
 2. Navigate to the project directory.
 
