@@ -104,6 +104,18 @@ npm run build
 
 The production-ready files are generated in the `dist/` directory.
 
+## Application Screenshots
+
+### Login Page
+![Login Page](screenshots/login.png)
+
+### User Dashboard
+![User Dashboard](screenshots/dashboard.png)
+
+### Admin Dashboard
+![Admin Dashboard](screenshots/admin-dashboard.png)
+
+
 ## Author
 
 Priya B A
